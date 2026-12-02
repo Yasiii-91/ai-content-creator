@@ -1,0 +1,13 @@
+# Core environment configuration
+python-dotenv>=1.0.1
+
+# LLM integration
+openai>=1.54.0
+
+# Document and data handling
+pydantic>=2.9.0
+PyYAML>=6.0.2
+markdown>=3.7
+
+# Testing
+pytest>=8.3.0
